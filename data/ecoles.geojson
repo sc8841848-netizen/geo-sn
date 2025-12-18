@@ -1,0 +1,11 @@
+{
+"type": "FeatureCollection",
+"name": "ecoles",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "osm_id": "5242394831", "code": 2082, "fclass": "school", "name": "Internat Taysiroul Hasiir" }, "geometry": { "type": "Point", "coordinates": [ -15.8921218, 14.8646465 ] } },
+{ "type": "Feature", "properties": { "osm_id": "5807083161", "code": 2082, "fclass": "school", "name": "CEM DE SADIO" }, "geometry": { "type": "Point", "coordinates": [ -15.5512827, 14.7981158 ] } },
+{ "type": "Feature", "properties": { "osm_id": "5807290636", "code": 2082, "fclass": "school", "name": "Ecole élementaire EFA Sadio 2" }, "geometry": { "type": "Point", "coordinates": [ -15.544398, 14.8045453 ] } },
+{ "type": "Feature", "properties": { "osm_id": "6512879985", "code": 2082, "fclass": "school", "name": "Cem Darou Salam Tip" }, "geometry": { "type": "Point", "coordinates": [ -15.8562466, 14.6739631 ] } }
+]
+}
